@@ -1,0 +1,15 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime generated data, logs, and reports
+data/
+logs/
+reports/
+
+# Virtual environments / IDE
+.venv/
+venv/
+.vscode/
+.idea/
